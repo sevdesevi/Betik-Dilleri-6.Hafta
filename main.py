@@ -12,7 +12,7 @@ class hesapmakinesi:
         sonuc=self.sayi1*self.say2
         self.hafiza.append(sonuc)
         print(sonuc)
-    def cikarma(self):                                      #BURAK ŞAHİN TARAFINDAN KODLANDI
+    def cikarma(self):                                    
         sonuc=self.sayi1-self.say2
         self.hafiza.append(sonuc)
         print(sonuc)
@@ -47,7 +47,7 @@ yazar=B.hafiza
 print(yazar)
 B.hafiza.sort()
 B.hafiza.reverse()
-AA=B.hafiza.pop()               #BURAK ŞAHİN TARAFINDAN KODLANDI
+AA=B.hafiza.pop()               
 print(B.hafiza)
 print("["+ str(AA) +"]")
 B.hafiza.clear()
